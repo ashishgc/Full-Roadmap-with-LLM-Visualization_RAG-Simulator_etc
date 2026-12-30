@@ -4,6 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090e1b">
 <meta name="description" content="Ashish AI Lab — interactive explorations of LLMs, RAG and agentic AI.">
+<script>
+  // Always open the learning page at its branded introduction, not a restored scroll position or anchor.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  window.addEventListener("pageshow", function () {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  });
+</script>
 <title>LLM Visualizer | Ashish AI Lab</title>
 <style>
 :root{color-scheme:dark;--bg:#090e1b;--line:#293750;--text:#eef4ff;--muted:#9eacc4;--blue:#8cc8ff;--mint:#85e0c0}
@@ -15,4 +23,8 @@
 <div class="chips" aria-label="Topics"><span class="chip">Large Language Models</span><span class="chip">Tokens & Embeddings</span><span class="chip">Transformers</span><span class="chip">Attention</span><span class="chip">Text Generation</span></div>
 <section class="workspace" id="visualizer" aria-label="Interactive LLM visualization"><div class="workspace-head"><div class="workspace-title"><span aria-hidden="true">◈</span> LLM Visualizer <span class="live">Interactive experience</span></div><a class="open-link" href="https://bbycroft.net/llm" target="_blank" rel="noopener noreferrer">Open original ↗</a></div><div class="frame-wrap"><iframe src="https://bbycroft.net/llm" title="Interactive Large Language Model visualization by Brendan Bycroft" loading="eager" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="frame-note"><details class="credit-disclosure"><summary>Credits & attribution</summary><div class="credit-copy"><p>LLM Visualization by <a href="https://bbycroft.net/" target="_blank" rel="noopener noreferrer">Brendan Bycroft</a>.</p><p>This is an independent learning wrapper and is not affiliated with or endorsed by the original creator. The visualization remains the work of its original creator.</p><p><a href="https://bbycroft.net/llm" target="_blank" rel="noopener noreferrer">View the original visualization ↗</a></p></div></details><span>If the visualization does not appear, <a href="https://bbycroft.net/llm" target="_blank" rel="noopener noreferrer">open the original site</a>.</span></div></section>
 <section class="below" id="about"><article class="info"><h2>What you'll explore</h2><p>Follow the flow through a transformer model and build an intuition for how input text is represented, processed through attention layers, and turned into generated output. The interactive visualization itself is provided by its original creator.</p></article><article class="info"><h2>Learning note</h2><p>This independent learning page brings the interactive visualization into an Ashish AI Lab learning space. Use the credits control beneath the visualization to view the original creator and source.</p></article></section></main>
-<footer class="shell footer"><span>© <span id="year"></span> Ashish AI Lab</span></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<footer class="shell footer"><span>© <span id="year"></span> Ashish AI Lab</span></footer><script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Ensure fresh visits and browser-restored visits begin at the Ashish AI Lab header.
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+</script></body></html>
