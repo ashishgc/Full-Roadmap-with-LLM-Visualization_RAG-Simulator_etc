@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lotus emblem">
-<rect width="64" height="64" rx="7" fill="#f1eedb"/>
-<g stroke="#111" stroke-width="2.2" stroke-linejoin="round">
-<path d="M32 51C20 42 18 28 32 8c14 20 12 34 0 43Z" fill="#2455d6"/>
-<path d="M29 49C16 47 7 37 8 22c14 2 23 12 21 27Z" fill="#f4e83a"/>
-<path d="M35 49c13-2 22-12 21-27-14 2-23 12-21 27Z" fill="#f4e83a"/>
-<path d="M25 52C13 53 7 47 5 39c10-1 17 3 20 13Z" fill="#2455d6"/>
-<path d="M39 52c12 1 18-5 20-13-10-1-17 3-20 13Z" fill="#2455d6"/>
-<path d="M14 54h36" fill="none" stroke-width="3"/>
-</g>
-<path d="M32 21v21m0-14-6-5m6 5 6-5m-6 12-5-4m5 4 5-4" fill="none" stroke="#f1eedb" stroke-width="2" stroke-linecap="round"/>
-<g fill="#f1eedb"><circle cx="32" cy="21" r="2"/><circle cx="26" cy="23" r="1.6"/><circle cx="38" cy="23" r="1.6"/><circle cx="27" cy="35" r="1.6"/><circle cx="37" cy="35" r="1.6"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect x="3" y="3" width="122" height="122" rx="24" fill="#10182d"/><circle cx="64" cy="64" r="49" fill="#f4e83a"/><path d="M17 79 34 48 25 43 48 31 42 20 70 28 84 39 109 45 91 54 111 66 84 69 72 91 54 105 39 99 28 88Z" fill="#071326"/><path d="m26 72 18-28 14-7-12 21 20-15-10 22 23-15-14 24-16 25-18-7Z" fill="#1768d7"/><path d="m56 38 18-8 16 10-10 12-19 4Z" fill="#2789f4"/><path d="m69 55 19-8 23 19-34 4-13-5Z" fill="#071326"/><path d="m84 59 27 7-28 7-14-6Z" fill="#1768d7"/><path d="M67 48q10-12 20-3q-1 16-15 17q-11-2-5-14Z" fill="#f4e83a" stroke="#071326" stroke-width="3"/><circle cx="78" cy="50" r="4.5" fill="#071326"/><path d="m32 88 18-12-5 17 18-11-8 19" fill="none" stroke="#f4e83a" stroke-width="3" stroke-linecap="round"/></svg>
