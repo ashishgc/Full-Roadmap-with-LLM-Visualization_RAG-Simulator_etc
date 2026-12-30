@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="The Curious Machine's curious raven mascot">
+<g stroke="#071326" stroke-linejoin="round" stroke-linecap="round">
+<path d="M102 423c-12-62 10-143 56-198 12-74 73-146 162-160 83-13 154 27 178 94 25 8 47 28 59 54l-64 10c-10 30-32 49-63 58 43 22 75 58 92 106l-70 44-111 20-127-8Z" fill="#10182d" stroke-width="12"/>
+<path d="M120 401c13-67 46-111 92-144l-20 65 67-51-26 68 77-54-37 86 73-39-47 79 91-21 46 35-134 39-126-8Z" fill="#124aab" stroke-width="8"/>
+<path d="M159 272c33-65 79-119 142-139 39-12 77-6 108 11-49-1-85 17-111 48 34-13 67-13 95 1-47 6-76 27-98 53 36-10 65-6 86 8-57 4-91 26-115 58-36-18-68-31-107-40Z" fill="#1768d7" stroke-width="8"/>
+<path d="M214 198c48-79 118-113 189-92 31 9 56 29 72 54-51-20-94-15-132 9 40-5 70 2 93 19-50-7-87 7-116 31-35-15-69-19-106-21Z" fill="#2789f4" stroke-width="7"/>
+<path d="M330 167c21-27 48-38 75-31 23 6 38 23 43 45-22-13-42-15-61-7 17 0 29 6 39 15-34-6-63 2-87 21-13-14-17-28-9-43Z" fill="#071326" stroke-width="7"/>
+<path d="M399 190c20-34 52-43 78-27 16 10 24 26 22 45-15-12-31-16-49-12 14 4 23 12 28 22-29-12-57-7-79 13-14-10-15-25 0-41Z" fill="#10182d" stroke-width="6"/>
+<path d="M454 215c31-22 72-18 100 6l53 45-79 10c-42 5-74-9-94-34Z" fill="#1768d7" stroke-width="10"/>
+<path d="m534 249 72 17-73 14-34-8Z" fill="#071326" stroke-width="6"/>
+<path d="M385 209c8-26 32-38 56-30 22 7 30 29 23 49-8 23-32 32-54 22-21-10-32-23-25-41Z" fill="#fffdf4" stroke-width="8"/>
+<path d="M405 217c4-16 18-25 31-20 13 5 17 20 12 32-5 13-18 19-31 13-12-6-17-13-12-25Z" fill="#f4e83a" stroke-width="5"/>
+<circle cx="427" cy="223" r="10" fill="#071326" stroke="none"/>
+<circle cx="431" cy="218" r="3.5" fill="#fffdf4" stroke="none"/>
+<path d="M479 328c37 4 62 27 68 58l-17 50-27-28-5-41-29 27-25-15 17-34Z" fill="#10182d" stroke-width="8"/>
+<path d="M500 360q30-8 44 18m-48 5q25-9 42 12" fill="none" stroke="#2789f4" stroke-width="8"/>
+<path d="M184 367c38-23 70-26 101-10l-31 18 55 4-35 20 62 12-73 18-76-14Z" fill="#071326" stroke-width="7"/>
+<path d="M175 376 205 358l-9 23 40-22-13 29 45-14-21 31-58 9Z" fill="#2789f4" stroke-width="5"/>
+<path d="M195 390h30l15-15h31" fill="none" stroke="#f4e83a" stroke-width="5"/>
+<circle cx="272" cy="375" r="5" fill="#f4e83a" stroke="none"/>
+<path d="M285 442c-10 18-13 31-7 41m7-41 19 29m-19-29 36 18" fill="none" stroke="#071326" stroke-width="12"/>
+<path d="M287 483q-17 4-24 18 20 8 40-1l13-10Z" fill="#1768d7" stroke-width="7"/>
+</g>
+<path d="M505 105q26-22 48-4m-34 20 32 5" fill="none" stroke="#f4e83a" stroke-width="9" stroke-linecap="round"/>
+<path d="m570 93 9-17m14 31 18-5" stroke="#f4e83a" stroke-width="7" stroke-linecap="round"/>
+</svg>
