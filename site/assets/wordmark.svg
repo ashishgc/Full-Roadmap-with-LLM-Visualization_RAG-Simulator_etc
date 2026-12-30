@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-label="The Curious Machine">
+<g transform="translate(8 10) scale(1.15)"><circle cx="64" cy="64" r="49" fill="#f4e83a"/><path d="M17 79 34 48 25 43 48 31 42 20 70 28 84 39 109 45 91 54 111 66 84 69 72 91 54 105 39 99 28 88Z" fill="#10182d"/><path d="m26 72 18-28 14-7-12 21 20-15-10 22 23-15-14 24-16 25-18-7Z" fill="#1768d7"/><path d="M67 48q10-12 20-3q-1 16-15 17q-11-2-5-14Z" fill="#f4e83a"/><circle cx="78" cy="50" r="4.5" fill="#10182d"/></g>
+<g fill="#10182d" font-family="Arial,Helvetica,sans-serif" font-weight="900"><text x="175" y="78" font-size="34">THE</text><text x="175" y="132" font-size="62" letter-spacing="-3">CURIOUS</text><text x="175" y="174" font-size="42" letter-spacing="-1">MACHINE</text></g>
+<path d="M178 145h535" stroke="#f4e83a" stroke-width="7" stroke-linecap="round"/>
+</svg>
